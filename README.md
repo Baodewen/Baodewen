@@ -33,6 +33,23 @@
   </p>
 </blockquote>
 
+<h2>Publications</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="24%">Venue</th>
+      <th align="left" width="76%">Paper</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="https://img.shields.io/badge/Electronics-2026-2EA44F?style=flat-square" alt="Electronics 2026" /></td>
+      <td><strong>ESR-PPO: On-Policy Episodic Reinforcement Learning with Expanded State-Reward Context</strong><br/><sub><strong>S. Hong</strong>, Y. Li, Y. Ying, X. Wang, and S. Guo* · <em>Electronics</em>, 2026</sub></td>
+    </tr>
+  </tbody>
+</table>
+
 <h2>Honors &amp; Awards</h2>
 
 <table>
