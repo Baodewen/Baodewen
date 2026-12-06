@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Sixian Hong (Baodewen)</h1>
-  <p>Autonomous Vehicles · Intelligent Transportation · Deep Reinforcement Learning · Time Series Forecasting</p>
+  <p>Autonomous Vehicles, Intelligent Transportation, Deep Reinforcement Learning, Time Series Forecasting</p>
   <p>B.Eng. student in Artificial Intelligence, Nanjing Tech University</p>
 
   <p>
@@ -45,7 +45,7 @@
   <tbody>
     <tr>
       <td><img src="https://img.shields.io/badge/Electronics-2026-2EA44F?style=flat-square" alt="Electronics 2026" /></td>
-      <td><strong>ESR-PPO: On-Policy Episodic Reinforcement Learning with Expanded State-Reward Context</strong><br/><sub><strong>S. Hong</strong>, Y. Li, Y. Ying, X. Wang, and S. Guo* · <em>Electronics</em>, 2026</sub></td>
+      <td><strong>ESR-PPO: On-Policy Episodic Reinforcement Learning with Expanded State-Reward Context</strong><br/><sub><strong>S. Hong</strong>, Y. Li, Y. Ying, X. Wang, and S. Guo*. <em>Electronics</em>, 2026.</sub></td>
     </tr>
   </tbody>
 </table>
@@ -62,7 +62,7 @@
   <tbody>
     <tr>
       <td><img src="https://img.shields.io/badge/National-Second%20Prize-0969DA?style=flat-square" alt="National Second Prize" /></td>
-      <td>7th Global Campus AI Algorithm Elite Competition<br/><sub>Algorithm Challenge · also Provincial Second Prize, Excellence Award</sub></td>
+      <td>7th Global Campus AI Algorithm Elite Competition (Algorithm Challenge)<br/><sub>also Provincial Second Prize, Excellence Award</sub></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/National-Second%20Prize-0969DA?style=flat-square" alt="National Second Prize" /></td>
